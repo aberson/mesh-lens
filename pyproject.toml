@@ -1,5 +1,6 @@
 [project]
 name = "mesh-lens"
+license = "MIT"
 version = "0.1.0"
 description = "Local-first Skill Mesh telemetry inventory and analysis (measurement-only; never changes routing)."
 readme = "README.md"
